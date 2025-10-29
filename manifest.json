@@ -1,0 +1,13 @@
+{
+  "fileLocations": [
+    {
+      "URIs": ["s3://your-bucket-name/ecommerce_sample.csv"]
+    }
+  ],
+  "globalUploadSettings": {
+    "format": "CSV",
+    "delimiter": ",",
+    "textqualifier": "'",
+    "containsHeader": "true"
+  }
+}

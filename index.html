@@ -1,0 +1,105 @@
+sudo tee /var/www/html/index.html > /dev/null <<'EOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anitha's E-Commerce Store</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #264653;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      width: 220px;
+      margin: 15px;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .product:hover {
+      transform: scale(1.05);
+    }
+    .product img {
+      width: 180px;
+      height: 150px;
+      border-radius: 10px;
+    }
+    footer {
+      background: #264653;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Anitha's E-Commerce Store</h1>
+    <p>Hosted on AWS EC2 t3.micro</p>
+  </header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="container">
+    <div class="product">
+      <img src="https://via.placeholder.com/180x150?text=Eco+Bottle" alt="Eco Bottle">
+      <h3>Eco-Friendly Bottle</h3>
+      <p>₹299</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/180x150?text=Recycled+Bag" alt="Recycled Bag">
+      <h3>Recycled Carry Bag</h3>
+      <p>₹199</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/180x150?text=Solar+Lamp" alt="Solar Lamp">
+      <h3>Solar Powered Lamp</h3>
+      <p>₹499</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/180x150?text=Plant+Pot" alt="Plant Pot">
+      <h3>Biodegradable Plant Pot</h3>
+      <p>₹149</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+  <footer>
+    <p>&copy; 2025 Anitha's E-Commerce | Powered by AWS EC2</p>
+  </footer>
+</body>
+</html>
+EOF
